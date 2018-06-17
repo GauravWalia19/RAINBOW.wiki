@@ -139,4 +139,3 @@ public class hello
 javac hello.java
 java hello
 ```
-## :octocat: HAPPY CODING :octocat: :copyright: Gaurav Walia
