@@ -31,7 +31,7 @@ touch hello.c
  *Open file hello.c in Text Editor and write code given below:*
 
 ```c
- #include "colors.h"
+ #include "rainbow.h"
  #include <stdio.h>
  int main()
  {
@@ -75,7 +75,7 @@ touch hello.cpp
 *Open file hello.cpp in Text Editor and write code given below:*
 
 ```c++
-#include "colors.h"
+#include "rainbow.h"
 #include <iostream>
 using namespace std;
 int main()
