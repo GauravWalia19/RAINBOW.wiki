@@ -109,7 +109,7 @@ cd src/JAVA
 bash java.sh
 ```
 
-### 3. If U want to use in your code than create a file with extension of cpp (hello.cpp) there. Write the code given below:
+### 3. If U want to use in your code than create a file with extension of java (hello.java) there. Write the code given below:
 
 *Terminal*
 
