@@ -1,1 +1,1 @@
-Welcome to the RAINBOW wiki!
+# Welcome to the RAINBOW wiki!
