@@ -27,7 +27,7 @@ touch hello.cpp
 *Open file hello.cpp in Text Editor and write code given below:*
 
 ```c++
-#include "rainbow.h"
+#include "rainbow.hpp"
 #include <iostream>
 using namespace std;
 int main()
