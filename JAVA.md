@@ -1,4 +1,4 @@
-## :cloud: USAGE IN JAVA (:octocat: LINUX :octocat:)
+## :cloud: USAGE IN JAVA (:octocat: LINUX / MAC :octocat:)
 
 ### 1. Download the ZIP or clone the repository using
 
