@@ -1,4 +1,4 @@
-## :cloud: USAGE IN C (:octocat: LINUX :octocat:)
+## :cloud: USAGE IN C (:octocat: LINUX / MAC :octocat:)
 
 ### 1. Download ZIP and extract or clone the repository using
 
