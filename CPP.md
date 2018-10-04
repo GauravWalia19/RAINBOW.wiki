@@ -12,7 +12,7 @@
 cd ~
 cd Downloads
 cd RAINBOW-master || cd RAINBOW
-cd src/C-C++
+cd src/C++
 bash cpp.sh
 ```
 
@@ -42,4 +42,3 @@ int main()
 g++ hello.cpp -o hello.out
 ./hello.out
 ```
-
