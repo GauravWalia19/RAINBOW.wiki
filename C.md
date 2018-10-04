@@ -12,11 +12,15 @@ git clone https://github.com/GauravWalia19/RAINBOW.git
 cd ~
 cd Downloads
 cd RAINBOW-master || cd RAINBOW
-cd src/C-C++
+cd src/C
+```
+### 3. To see usage of rainbow type
+
+```bash
 bash c.sh
 ```
-
-### 3. If U want to use in your code than create a file with extension of c (hello.c) there. Write the code given below
+ 
+### 4. If U want to use in your code than create a file with extension of c (hello.c) there. Write the code given below
 
 *Terminal*
 
@@ -27,7 +31,7 @@ touch hello.c
  *Open file hello.c in Text Editor and write code given below:*
 
 ```c
- #include "rainbow.h"
+ #include "rainbow.h" //including rainbow
  #include <stdio.h>
  int main()
  {
@@ -35,7 +39,7 @@ touch hello.c
  }
 ```
 
-### 4. Compile and Run using commands
+### 5. Compile and Run using commands
 
 ```bash
 gcc hello.c -o hello
